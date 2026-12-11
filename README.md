@@ -4,7 +4,7 @@
 
 **Live site:** https://new-ilr-rules-and-calculator.netlify.app
 
-**Design document:** [High-Level Design (HLD)](docs/HLD.md) – architecture, application flow, calculation logic, deployment.
+**Design document:** [High-Level Design (HLD)](docs/HLD.md) ([PDF](docs/HLD.pdf)) – architecture, application flow, calculation logic, deployment.
 
 A static website (plain HTML/CSS/JS, no build step, no backend) that shows:
 
