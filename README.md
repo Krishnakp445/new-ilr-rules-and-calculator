@@ -2,6 +2,8 @@
 
 © 2026 Krishan. All rights reserved. Signature-ID: `KRISHAN-ILR-2026-7F3A9C`
 
+**Live site:** https://new-ilr-rules-and-calculator.netlify.app
+
 A static website (plain HTML/CSS/JS, no build step, no backend) that shows:
 
 1. **Top half** – current ILR rules vs. the Earned Settlement rules from **27 January 2027** (Statement of Changes HC 791).
