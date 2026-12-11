@@ -576,11 +576,11 @@
     var applyDate = r.applyFrom || r.finalDate;
     if (r.route.sw && applyDate >= B2_DATE && (i.english === 'B1' || i.english === 'none')) {
       add('urgent', 'You will need B2 English',
-        'Skilled Worker settlement applications from 26 March 2027 need B2 speaking & listening. Book an approved SELT (e.g. IELTS for UKVI Life Skills B2) in good time.');
+        'Skilled Worker settlement applications from 26 March 2027 need B2 speaking & listening. Book a Home Office approved SELT (e.g. IELTS for UKVI, LanguageCert SELT, PSI Skills for English) at B2 or higher – a C1 result also counts – and check it is still valid (generally 2 years) when you apply.');
     } else if (i.english === 'none') {
       add('info', 'Book your English test', 'Most ILR applicants need an approved English test (B1, or B2 for Skilled Worker from 26 March 2027) unless exempt.');
     } else if (i.english === 'C1') {
-      add('good', 'Strong English', 'C1 English exceeds current requirements and is likely to count in your favour under future Earned Settlement phases.');
+      add('good', 'Strong English', 'C1 meets both the B1 and the new B2 requirement, as long as it is from a Home Office approved SELT taken at an approved centre and is still valid (generally 2 years) when you apply.');
     }
 
     if (i.litu === 'no') {
