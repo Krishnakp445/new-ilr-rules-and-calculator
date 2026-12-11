@@ -4,6 +4,8 @@
 
 **Live site:** https://new-ilr-rules-and-calculator.netlify.app
 
+**Design document:** [High-Level Design (HLD)](docs/HLD.md) – architecture, application flow, calculation logic, deployment.
+
 A static website (plain HTML/CSS/JS, no build step, no backend) that shows:
 
 1. **Top half** – current ILR rules vs. the Earned Settlement rules from **27 January 2027** (Statement of Changes HC 791).
