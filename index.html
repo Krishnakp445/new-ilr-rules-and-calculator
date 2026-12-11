@@ -17,7 +17,7 @@
   <meta name="copyright" content="© 2026 Krishan" />
   <meta name="generator" content="krishan-ilr-signature:S1JJU0hBTi1JTFItMjAyNi03RjNBOUM=" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇬🇧</text></svg>" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body data-owner="krishan" data-sig="KRISHAN-ILR-2026-7F3A9C">
 
@@ -69,7 +69,7 @@
     <div class="wrap calc-layout">
       <form id="ilrForm" class="card calc-form" novalidate>
         <h2>ILR date calculator</h2>
-        <p class="muted">Enter your details. Nothing leaves your browser.</p>
+        <p class="privacy-badge">🔒 We do not store any of your data. Everything is calculated in your browser and disappears when you close the page. <a href="#privacy">Privacy</a></p>
 
         <label>Your name <span class="opt">(optional)</span>
           <input type="text" id="name" placeholder="e.g. Priya" autocomplete="off" />
@@ -200,6 +200,22 @@
     </div>
   </section>
 
+  <!-- ===================== PRIVACY ===================== -->
+  <section id="privacy" class="privacy-section">
+    <div class="wrap">
+      <div class="privacy-card">
+        <h2>🔒 Privacy disclaimer – we do not store your data</h2>
+        <ul>
+          <li><strong>No data is stored.</strong> We do not save, collect or keep any information you enter (name, dates, salary, travel or any other answer).</li>
+          <li><strong>Nothing is sent anywhere.</strong> All calculations run only inside your own web browser. Your answers are never sent to us or to any server.</li>
+          <li><strong>No accounts, cookies, tracking or analytics.</strong> The site does not use cookies, local storage, advertising or analytics tools.</li>
+          <li><strong>Gone when you close the page.</strong> Refreshing or closing the page clears everything you entered.</li>
+          <li><strong>Hosting.</strong> The site is hosted on Netlify, which (like any web host) may keep standard technical server logs such as IP address and browser type for security and operation. We do not use these to identify you. See <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener">Netlify's privacy policy</a>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== OFFICIAL SOURCES ===================== -->
   <section id="official" class="official-section">
     <div class="wrap">
@@ -236,10 +252,11 @@
 
   <footer class="site-footer">
     <div class="wrap">
+      <p class="footer-privacy">🔒 We do not store any user data · <a href="#privacy">Privacy</a> · <a href="#advice">Disclaimer</a></p>
       <p id="sigLine">Designed &amp; built by Krishan · © <span id="year">2026</span></p>
     </div>
   </footer>
 
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@ A static website (plain HTML/CSS/JS, no build step, no backend) that shows:
 3. **Visa renewal plan** – when the sponsor should start the renewal (CoS), the application window, how many years to renew for (recommended or chosen, max 5 per Skilled Worker grant), how many renewals are needed before ILR, and the estimated health surcharge.
 4. **Advice section** – personalised tips based on the inputs (deadlines, salary, English B2, absences, public funds, debts, sponsor risk).
 
-All calculation happens in the visitor's browser. No data is sent anywhere.
+**Privacy:** we do not store any user data. All calculation happens in the visitor's browser; nothing is sent anywhere, and the site uses no cookies, local storage, accounts or analytics. (Netlify, the host, may keep standard server logs.)
 
 ## Files
 
